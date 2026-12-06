@@ -29,7 +29,7 @@ export function Footer() {
             Privacy &amp; About
           </Link>
           <a
-            href="https://github.com/your-org/ai-scam-shield"
+            href="https://github.com/Sejalsoni30/AI_SCAM_SHIELD.git"
             target="_blank"
             rel="noopener noreferrer"
             className="hover:text-indigo-600 dark:hover:text-indigo-400"
