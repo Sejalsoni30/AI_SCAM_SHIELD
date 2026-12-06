@@ -1,0 +1,196 @@
+[
+  {
+    "id": "upi-collect-qr",
+    "title": "UPI Collect Request & QR-Scan-to-Receive Fraud",
+    "category": "Banking & UPI",
+    "riskLevel": "high",
+    "steps": [
+      "A buyer on OLX/Facebook Marketplace or a fake cashback sender offers to pay you immediately.",
+      "They send a UPI collect request or QR code and claim you must enter your UPI PIN to 'receive' the money.",
+      "Entering your PIN actually authorizes a debit from your bank account straight to the scammer."
+    ],
+    "redFlags": [
+      "Asking to scan a QR code or enter UPI PIN to receive funds",
+      "Fake payment screenshots or rush to 'approve within 2 minutes'",
+      "Cashback or refund links outside the official UPI app"
+    ],
+    "example": "Congratulations! You won Rs 5,000 cashback. Approve this collect request and enter your UPI PIN to receive funds.",
+    "howToStaySafe": [
+      "Remember the golden rule: you NEVER enter a UPI PIN or scan a QR code to receive money.",
+      "Decline unexpected collect requests inside PhonePe, Google Pay, or Paytm and block the sender.",
+      "Report fraud immediately at cybercrime.gov.in or dial 1930."
+    ]
+  },
+  {
+    "id": "fake-bank-kyc",
+    "title": "Fake Bank KYC & Account Block Phishing",
+    "category": "Banking & UPI",
+    "riskLevel": "high",
+    "steps": [
+      "You receive an urgent SMS or WhatsApp message warning your SBI, HDFC, or ICICI account will be blocked in 24 hours.",
+      "The message includes a shortened link (bit.ly) or lookalike domain asking you to update PAN/KYC.",
+      "The fake page steals your netbanking login, card details, and OTP to drain your account."
+    ],
+    "redFlags": [
+      "Shortened URLs or unofficial domains (e.g., sbi-kyc-update.xyz)",
+      "Threatening immediate account suspension or KYC expiry",
+      "Sent from an ordinary 10-digit mobile number"
+    ],
+    "example": "URGENT: Your SBI Bank account will be blocked within 24 hours! Update KYC immediately at https://bit.ly/sbi-kyc-now.",
+    "howToStaySafe": [
+      "Always check KYC status inside your bank's official app or call the number on the back of your card.",
+      "Never tap shortened links in bank-related SMS messages.",
+      "Report phishing SMS numbers on Chakshu (sancharsaathi.gov.in)."
+    ]
+  },
+  {
+    "id": "digital-arrest",
+    "title": "\"Digital Arrest\" & Fake Police/CBI Video Calls",
+    "category": "Impersonation & Threats",
+    "riskLevel": "high",
+    "steps": [
+      "An automated call claims TRAI will disconnect your SIM or FedEx seized a parcel with illegal items in your Aadhaar's name.",
+      "You are transferred to a scammer dressed as a CBI, ED, or Police officer on WhatsApp or Skype video.",
+      "They claim you are under 'digital arrest', forbid you from telling anyone, and demand money for 'verification' or 'bail'."
+    ],
+    "redFlags": [
+      "Demand to stay continuously on a Skype or WhatsApp video call",
+      "Strict secrecy orders ('do not tell family or friends')",
+      "Asking you to transfer money to a 'government safe custody' account"
+    ],
+    "example": "CBI Cyber Cell notice: Illegal parcel linked to your Aadhaar. Stay on video call for digital arrest verification and keep confidential.",
+    "howToStaySafe": [
+      "Indian police, CBI, ED, and courts NEVER conduct 'digital arrests' or interrogate over WhatsApp/Skype.",
+      "Hang up immediately, tell a family member, and verify at your nearest police station.",
+      "Report at cybercrime.gov.in or call 1930."
+    ]
+  },
+  {
+    "id": "telegram-job-task",
+    "title": "Work-From-Home / Telegram Prepaid Task Scam",
+    "category": "Jobs & Prizes",
+    "riskLevel": "high",
+    "steps": [
+      "A recruiter texts on WhatsApp offering Rs 3,000-8,000/day for simple tasks like liking YouTube videos or rating hotels.",
+      "They pay a small Rs 150-300 initial reward via UPI to build trust and move you to a Telegram group.",
+      "Soon they require 'prepaid VIP tasks' or registration deposits of Rs 1,000 to Rs 50,000+—and freeze your funds when you try to withdraw."
+    ],
+    "redFlags": [
+      "High daily pay for zero-skill tasks (like/subscribe/review)",
+      "Moving conversations to private Telegram channels",
+      "Asking you to pay a registration fee or prepaid task deposit to unlock earnings"
+    ],
+    "example": "Part-time WFH job! Earn Rs 5,000/day liking YouTube videos. Join our Telegram channel and pay Rs 499 to unlock VIP tasks.",
+    "howToStaySafe": [
+      "Legitimate employers never ask job seekers to deposit money to earn wages.",
+      "Ignore unsolicited part-time job offers from unknown WhatsApp numbers.",
+      "Block the group and report scam UPI IDs on 1930 / cybercrime.gov.in."
+    ]
+  },
+  {
+    "id": "fake-courier-customs",
+    "title": "Fake Courier & Customs Clearance Scam",
+    "category": "Impersonation & Threats",
+    "riskLevel": "high",
+    "steps": [
+      "An SMS claims an India Post, FedEx, or DHL package cannot be delivered due to an incomplete address or unpaid customs duty.",
+      "A lookalike tracking link asks for a tiny fee (Rs 10-50) via credit/debit card.",
+      "Entering your card and OTP authorizes a massive international or unauthorized transaction."
+    ],
+    "redFlags": [
+      "Unexpected delivery alert when you did not order anything",
+      "Lookalike courier domain (e.g., indiapost-track.top)",
+      "Requesting full card details + OTP for a tiny redelivery fee"
+    ],
+    "example": "India Post: Your parcel is held at customs. Update address and pay Rs 25 redelivery fee at http://indiapost-verify.xyz/pay.",
+    "howToStaySafe": [
+      "Track shipments only on the official courier website or inside the shopping app where you placed the order.",
+      "Read OTP SMS messages carefully—check the merchant name and exact transaction amount before entering an OTP."
+    ]
+  },
+  {
+    "id": "remote-access-apk",
+    "title": "Fake Customer Care & Remote Access (AnyDesk / APK)",
+    "category": "Tech & Links",
+    "riskLevel": "high",
+    "steps": [
+      "You search Google for a bank or airline helpline and unknowingly call a scammer-planted number.",
+      "The fake support agent asks you to install AnyDesk, TeamViewer, QuickSupport, or a '.apk' support file.",
+      "Once you share the screen-share code or install the APK, they watch your OTPs and empty your bank/UPI apps."
+    ],
+    "redFlags": [
+      "Customer care asking to install AnyDesk, TeamViewer, or an APK via WhatsApp",
+      "Helpline numbers found in unverified Google Ads or social media comments",
+      "Requesting 'screen share for refund verification'"
+    ],
+    "example": "To process your refund fast, please download TeamViewer QuickSupport or install refund_support.apk and share the 9-digit code.",
+    "howToStaySafe": [
+      "Only use helpline numbers listed inside official apps or printed on the back of your bank card.",
+      "Never install APK files from WhatsApp/SMS or grant screen-sharing access to strangers."
+    ]
+  },
+  {
+    "id": "electricity-disconnection",
+    "title": "Electricity Bill Disconnection Threat",
+    "category": "Impersonation & Threats",
+    "riskLevel": "medium",
+    "steps": [
+      "You receive a WhatsApp or SMS warning your home power will be cut tonight at 9:30 PM due to an unverified previous bill.",
+      "The message tells you to urgently call a personal mobile number of an 'electricity officer'.",
+      "On the call, they send a phishing payment link or ask for AnyDesk to 'update your meter status'."
+    ],
+    "redFlags": [
+      "Threatening same-night power disconnection over WhatsApp/SMS",
+      "Asking you to call a 10-digit personal mobile number",
+      "Demanding instant payment outside official utility portals"
+    ],
+    "example": "Dear consumer, your electricity power will be disconnected tonight at 9:30 PM because last month bill was not updated. Call officer at 98XXXXXXXX immediately.",
+    "howToStaySafe": [
+      "Check your real bill status directly in your state electricity board app or UPI bill-pay section.",
+      "Electricity providers never send personal mobile numbers on WhatsApp threatening same-night disconnection."
+    ]
+  },
+  {
+    "id": "loan-app-extortion",
+    "title": "Instant Loan App Harassment & Threats",
+    "category": "Banking & UPI",
+    "riskLevel": "high",
+    "steps": [
+      "An unverified loan app offers instant cash with no paperwork, often distributed via APK or social media ads.",
+      "During setup, the app demands full access to your phone contacts, photo gallery, and SMS.",
+      "Even after repayment, scammers demand exorbitant fees and threaten to send morphed photos to your contact list."
+    ],
+    "redFlags": [
+      "Loan apps not backed by an RBI-registered NBFC or bank",
+      "Downloaded via APK links outside Google Play / App Store",
+      "Excessive permissions for contacts, gallery, and call logs"
+    ],
+    "example": "Instant Rs 50,000 loan in 5 minutes! No CIBIL check. Download cashfast_loan.apk now.",
+    "howToStaySafe": [
+      "Borrow only from RBI-regulated banks and verified NBFCs.",
+      "Never install loan APKs from links or grant contact/gallery permissions.",
+      "If threatened, do not pay extortion demands—preserve screenshots and report at cybercrime.gov.in / 1930."
+    ]
+  },
+  {
+    "id": "lottery-prize-fee",
+    "title": "Lottery, Cashback & Advance Fee Scam",
+    "category": "Jobs & Prizes",
+    "riskLevel": "medium",
+    "steps": [
+      "A message announces you won a KBC lottery, car, or festival cashback worth lakhs of rupees.",
+      "To claim it, you are asked to pay a 'processing fee', 'registration charge', or 'tax' upfront.",
+      "Each payment leads to another excuse for more fees until you stop paying."
+    ],
+    "redFlags": [
+      "Winning a contest or lottery you never entered",
+      "Asking for registration, tax, or processing fees upfront",
+      "Fake certificates with poorly edited logos"
+    ],
+    "example": "Inaam! You have won Rs 25,00,000 lucky draw! Pay Rs 2,500 processing fee today to claim your prize.",
+    "howToStaySafe": [
+      "Real prizes and legitimate refunds never require you to send money first.",
+      "Verify brand offers only inside the brand's official website or app."
+    ]
+  }
+]

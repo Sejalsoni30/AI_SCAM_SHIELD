@@ -30,8 +30,12 @@ yarn-debug.log*
 yarn-error.log*
 .pnpm-debug.log*
 
-# env files (can opt-in for committing if needed)
-.env*
+# env files and secrets
+.env
+.env.local
+.env*.local
+firebase-adminsdk*.json
+serviceAccount*.json
 
 # vercel
 .vercel
